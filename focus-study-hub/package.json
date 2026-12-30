@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://<your-github-username>.github.io/focus-study-hub",
+  "homepage": "https://frost-byte868.github.io/focus-study-hub",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
